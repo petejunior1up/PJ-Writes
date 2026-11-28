@@ -1217,3 +1217,8 @@ a {
     font-size: 3.5rem;
   }
 }
+
+/* Portfolio sample reading enhancements */
+.portfolio-item[hidden] { display: none !important; }
+.modal-body h3 { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; color: var(--text-main); margin: 1.7rem 0 .65rem; }
+.modal-body .sample-tags { color: var(--gold); font-size: .85rem; }
