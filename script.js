@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Add a real contact email only after PJ Writes chooses and verifies one.
   // Until then, the form clearly reports that enquiries are not connected.
-  const CONTACT_EMAIL = '';
+  const CONTACT_EMAIL = 'xypher404x@gmail.com';
 
   // Loader: remove even if an unexpected script error occurs later.
   const loader = $('#loader');
