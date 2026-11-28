@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PJ Writes | Professional Writing & Creative Content</title>
+  <meta name="description" content="PJ Writes offers professional writing, creative storytelling, business content and speechwriting services for individuals and organisations in Uganda and internationally.">
+  <meta name="keywords" content="professional writing, creative writing, speechwriting, business content, Uganda writer, PJ Writes">
+  <meta property="og:title" content="PJ Writes | Words That Work">
+  <meta property="og:description" content="Thoughtful writing for ideas that deserve to be heard. Professional, creative and digital content services.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0C0C0E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C9A66B'>P</text></svg>">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-wordmark">PJ WRITES</span>
+      <div class="loader-line"></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor (desktop only) -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">PJ</span>
+        <span class="logo-text">WRITES</span>
+        <span class="logo-accent"></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-gold nav-cta">Start a Project</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="label">Independent Writing & Creative Studio</p>
+      <h1 class="hero-title">
+        <span class="line"><span>Your ideas deserve</span></span>
+        <span class="line"><span>better words.</span></span>
+      </h1>
+      <p class="hero-sub">From powerful stories to professional business communication, PJ Writes transforms ideas into thoughtful, compelling and beautifully crafted words.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-primary">Explore Our Work</a>
+        <a href="#contact" class="btn btn-outline">Start a Project</a>
+      </div>
+      <p class="trust">Thoughtfully written. Carefully refined. Made to communicate.</p>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1600&q=80" alt="Elegant writing desk with fountain pen and notebook under warm light" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Brand Introduction -->
+  <section class="section intro" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">Words are more than sentences. They're how ideas become meaningful.</h2>
+      <p class="intro-text reveal">PJ Writes is an independent writing brand built around the belief that good communication makes a difference. We help individuals, entrepreneurs and organisations express their ideas through clear, engaging and carefully developed content.</p>
+      <div class="principles">
+        <div class="principle reveal">
+          <span class="principle-num">01</span>
+          <h3>Clarity</h3>
+          <p>Every message should be easy to understand and purposeful.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="principle-num">02</span>
+          <h3>Creativity</h3>
+          <p>Every piece should have personality, originality and meaning.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="principle-num">03</span>
+          <h3>Precision</h3>
+          <p>Every detail deserves attention, from the first draft to the final sentence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <h2 class="section-title reveal">Writing that works for every purpose.</h2>
+      <p class="section-sub reveal">Different ideas require different voices. We adapt our writing to the audience, purpose and personality of every project.</p>
+      <div class="services-grid">
+        <!-- Service cards will be enhanced with JS for expand -->
+        <article class="service-card reveal" data-service="1">
+          <div class="service-header">
+            <span class="service-num">01</span>
+            <div class="service-icon">✎</div>
+          </div>
+          <h3>Professional Writing</h3>
+          <p>Clear, polished and structured writing for academic, professional and personal communication needs.</p>
+          <ul class="service-examples">
+            <li>Professional documents</li>
+            <li>Reports and proposals</li>
+            <li>Personal statements</li>
+            <li>Business communication</li>
+            <li>Professional profiles</li>
+          </ul>
+          <button class="service-explore">Explore Service</button>
+        </article>
+
+        <article class="service-card reveal" data-service="2">
+          <div class="service-header">
+            <span class="service-num">02</span>
+            <div class="service-icon">✦</div>
+          </div>
+          <h3>Creative Writing</h3>
+          <p>Original storytelling and expressive writing that captures attention and communicates emotion.</p>
+          <ul class="service-examples">
+            <li>Short stories</li>
+            <li>Poems</li>
+            <li>Creative concepts</li>
+            <li>Personal narratives</li>
+            <li>Script and storytelling development</li>
+          </ul>
+          <button class="service-explore">Explore Service</button>
+        </article>
+
+        <article class="service-card reveal" data-service="3">
+          <div class="service-header">
+            <span class="service-num">03</span>
+            <div class="service-icon">◈</div>
+          </div>
+          <h3>Business & Digital Content</h3>
+          <p>Purposeful content that helps businesses establish their voice and communicate effectively with their audiences.</p>
+          <ul class="service-examples">
+            <li>Website content</li>
+            <li>Business descriptions</li>
+            <li>Brand storytelling</li>
+            <li>Social media captions</li>
+            <li>Promotional copy</li>
+          </ul>
+          <button class="service-explore">Explore Service</button>
+        </article>
+
+        <article class="service-card reveal" data-service="4">
+          <div class="service-header">
+            <span class="service-num">04</span>
+            <div class="service-icon">❝</div>
+          </div>
+          <h3>Speechwriting</h3>
+          <p>Thoughtfully structured speeches designed to communicate ideas with confidence, clarity and impact.</p>
+          <ul class="service-examples">
+            <li>Professional speeches</li>
+            <li>Event speeches</li>
+            <li>Presentations</li>
+            <li>Introductions</li>
+            <li>Special occasion speeches</li>
+          </ul>
+          <button class="service-explore">Explore Service</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why PJ Writes -->
+  <section class="section why">
+    <div class="container">
+      <h2 class="section-title reveal">Not just writing. Thoughtful communication.</h2>
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <span class="why-num">01</span>
+          <h3>Human-Centred Approach</h3>
+          <p>We believe every project deserves an understanding of the person, purpose and message behind it.</p>
+        </div>
+        <div class="why-item reveal">
+          <span class="why-num">02</span>
+          <h3>Adaptable Voice</h3>
+          <p>We adjust our tone and writing style to suit the audience and objective of each project.</p>
+        </div>
+        <div class="why-item reveal">
+          <span class="why-num">03</span>
+          <h3>Attention to Detail</h3>
+          <p>We value structure, clarity, originality and careful refinement.</p>
+        </div>
+        <div class="why-item reveal">
+          <span class="why-num">04</span>
+          <h3>Purposeful Delivery</h3>
+          <p>We focus on creating writing that communicates effectively rather than simply filling a page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <h2 class="section-title reveal">A glimpse into our work.</h2>
+      <p class="section-sub reveal">Every sample reflects a different approach to language, creativity and communication.</p>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="creative">Creative Writing</button>
+        <button class="filter-btn" data-filter="professional">Professional Writing</button>
+        <button class="filter-btn" data-filter="business">Business Content</button>
+        <button class="filter-btn" data-filter="speech">Speechwriting</button>
+      </div>
+      <div class="portfolio-grid">
+        <article class="portfolio-item reveal" data-category="creative">
+          <div class="portfolio-image">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="The Last Letter - reflective short story cover" loading="lazy">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-num">PROJECT 001</span>
+            <h3>The Last Letter</h3>
+            <p class="portfolio-cat">Creative Writing · Short Story</p>
+            <p class="portfolio-desc">An original reflective short story exploring ambition, family, memory and the meaning of success.</p>
+            <button class="btn btn-outline read-sample" data-modal="last-letter">Read Sample</button>
+          </div>
+        </article>
+        <!-- Placeholder for future items -->
+        <article class="portfolio-item reveal placeholder" data-category="professional">
+          <div class="portfolio-image placeholder-img">
+            <span>Coming Soon</span>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-num">PROJECT 002</span>
+            <h3>Professional Profile</h3>
+            <p class="portfolio-cat">Professional Writing</p>
+            <p class="portfolio-desc">A sample of carefully crafted professional communication. Full piece available upon request.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section process" id="process">
+    <div class="container">
+      <h2 class="section-title reveal">From your idea to the final word.</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">01</div>
+          <h3>Discover</h3>
+          <p>We begin by understanding your idea, purpose, audience and expectations.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">02</div>
+          <h3>Develop</h3>
+          <p>We organise the information and develop a writing direction suited to your project.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">03</div>
+          <h3>Refine</h3>
+          <p>We review the content, improve clarity and polish the writing.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">04</div>
+          <h3>Deliver</h3>
+          <p>The completed work is presented in the agreed format.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Quote -->
+  <section class="section quote">
+    <div class="container">
+      <blockquote class="quote-text reveal">
+        Great writing doesn't simply communicate an idea. It gives that idea a voice.
+      </blockquote>
+      <p class="quote-brand">PJ WRITES — WORDS THAT WORK.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <h2 class="section-title reveal">Frequently Asked Questions</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header">What writing services does PJ Writes offer?</button>
+          <div class="accordion-content">
+            <p>We offer professional writing, creative writing, business and digital content, and speechwriting. Each service is tailored to the specific needs of the project.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Do you work with international clients?</button>
+          <div class="accordion-content">
+            <p>Yes. While based in Uganda, we work with clients internationally. Communication is handled via email and digital tools.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Can I request a completely customised writing project?</button>
+          <div class="accordion-content">
+            <p>Absolutely. Most of our work is custom. Share your brief and we will discuss the best approach.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">How do I begin a project?</button>
+          <div class="accordion-content">
+            <p>Send an enquiry through the form below or email us. We will respond with questions to understand your needs before providing a proposal.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Can I see writing samples before making an enquiry?</button>
+          <div class="accordion-content">
+            <p>Yes. Visit the Portfolio section to view available samples. Additional examples can be shared upon request for relevant projects.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">How do project timelines and pricing work?</button>
+          <div class="accordion-content">
+            <p>Timelines and pricing depend on the nature, length, complexity and specific requirements of each project. We provide a clear quote after reviewing your brief. No fixed rates are published as every project is different.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Have an idea? Let's put it into words.</h2>
+      <p class="section-sub reveal">Tell us a little about your project. We'd be glad to explore how PJ Writes can help.</p>
+      
+      <div class="contact-grid">
+        <form class="enquiry-form" id="enquiryForm" novalidate>
+          <div class="form-note">
+            <strong>Demonstration form.</strong> This form is not yet connected to a backend. For now, please email us directly at <a href="mailto:hello@pjwrites.example">hello@pjwrites.example</a> or use WhatsApp once details are added. Connect Formspree, Netlify Forms, or your preferred service to make it live.
+          </div>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="country">Country</label>
+            <input type="text" id="country" name="country" required>
+          </div>
+          <div class="form-group">
+            <label for="service">Type of Writing Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="professional">Professional Writing</option>
+              <option value="creative">Creative Writing</option>
+              <option value="business">Business & Digital Content</option>
+              <option value="speech">Speechwriting</option>
+              <option value="other">Other / Custom</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="description">Project Description</label>
+            <textarea id="description" name="description" rows="5" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="deadline">Expected Deadline</label>
+            <input type="text" id="deadline" name="deadline" placeholder="e.g. 2 weeks, flexible">
+          </div>
+          <div class="form-group">
+            <label for="budget">Optional Budget Range</label>
+            <input type="text" id="budget" name="budget" placeholder="e.g. $500–$1000">
+          </div>
+          <button type="submit" class="btn btn-gold">Send Project Enquiry</button>
+          <div class="form-message" id="formMessage"></div>
+        </form>
+
+        <div class="contact-aside">
+          <h3>Other ways to reach us</h3>
+          <p>Email: <a href="mailto:hello@pjwrites.example">hello@pjwrites.example</a></p>
+          <p>WhatsApp: <span class="placeholder">+256 XXX XXX XXX</span></p>
+          <div class="social-placeholders">
+            <span>Instagram</span>
+            <span>LinkedIn</span>
+            <span>X</span>
+          </div>
+          <p class="aside-note">Replace placeholders with your actual contact details before launching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <h2 class="footer-wordmark">PJ WRITES.</h2>
+      <p class="footer-tagline">Words That Work.</p>
+      <p class="footer-statement">Thoughtful writing for ideas that deserve to be heard.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PJ Writes. All rights reserved.</p>
+      <div class="gold-line"></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Reading Modal -->
+  <div class="modal" id="readingModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Content loaded via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
